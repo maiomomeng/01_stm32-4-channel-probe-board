@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "stm32f0xx_gpio.h": "c",
+        "core_cm0.h": "c",
+        "modbus.h": "c",
+        "clock.h": "c",
+        "stm32f0xx_misc.h": "c",
+        "pinset.h": "c",
+        "crc16.h": "c",
+        "sysconfig.h": "c"
+    },
+    "C_Cpp.errorSquiggles": "enabled"
+}

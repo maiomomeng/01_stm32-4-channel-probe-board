@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "abcc_Library")(type "KiCad")(uri "${KIPRJMOD}/New_Library.kicad_sym")(options "")(descr ""))
+  (lib (name "SamacSys_Parts")(type "KiCad")(uri "E:/kicad/SamacSys_Parts.kicad_sym")(options "")(descr ""))
+)
